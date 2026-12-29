@@ -123,7 +123,7 @@ The Excel workbook contains five worksheets:
 4. DNS Filtering and Data Cleaning
 5. Threat Findings and Recommendations
 
-### [Download the Excel Investigation Report](./Sanuthmi_Peiris_Task_3_DNS_Threat_Hunt.xlsx?raw=true)
+### [Download the Excel Investigation Report](https://raw.githubusercontent.com/SanuthmiPeiris/ghatpath-dns-hunt/main/Sanuthmi_Peiris_Task_3_DNS_Threat_Hunt.xlsx)
 
 ## Skills Demonstrated
 
